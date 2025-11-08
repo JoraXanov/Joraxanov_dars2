@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: rgb(86, 66, 104);
+    margin-left: 80px;
+}
+.box {
+    position: relative;
+    top: 40px;
+    left: 40px;
+}
+.top {
+    position: relative;
+    top: -50px;
+}
+.div {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: -50px;
+    gap: 20px;
+
+}
+a {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+.button {
+    display: flex;
+    justify-content: right;
+    position: relative;
+    top: -80px;
+    left: -60px;
+    gap: 40px;
+    
+}
+.btn {
+    padding: 10px 20px;
+    background: transparent;
+    border-radius: 14px;
+}
+.btn1 {
+    padding: 10px 20px;
+    background-color: rgb(186, 145, 225);
+    border-radius: 14px;
+    border: none;
+}
+.div-1 {
+    width: 400px;
+    margin-left: 40px;
+    position: relative;
+    top: 20px;
+    
+
+}
+.tot {
+    display:flex;
+    justify-content: right;
+    margin-top: -300px;
+    position: relative;
+    right: 50px;
+} 
+div>h1 {
+    margin-top: 10px;
+    font-size: 39px;
+}
+div>button {
+    padding: 10px 20px;
+    border-radius: 15px;
+    position: relative;
+    left: 13px;
+}
+.h1 {
+    padding: 20px;
+}
+.p {
+    padding: 20px;
+}
+.ton {
+    background-color: darkmagenta;
+}
+.mol {
+    position: relative;
+    left: 30px;
+    top: 14px;
+}
+.bola {
+    position: relative;
+    top: -10px;
+    right: -130px;
+}
+.sit {
+    position: relative;
+    left: 50px;
+    top: 50px;
+}
+.aaa {
+    text-align: center;
+    position: relative;
+    bottom: 100px;
+}
+.tel {
+    position: relative;
+    left: 540px;
+    bottom: 50px;
+}
+.suv {
+    text-align: right;
+    position: relative;
+    bottom: 205px;
+    left: -80px;
+}
+.dr {
+    position: relative;
+    bottom: 150px;
+    left: 1040px;
+}
+.ttt {
+    border: 2px solid white;
+    max-width: 1400px;
+    height: 200px;
+    border-radius: 70px;
+}
